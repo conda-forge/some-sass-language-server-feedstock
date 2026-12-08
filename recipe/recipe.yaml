@@ -1,5 +1,5 @@
 context:
-  version: "2.3.9"
+  version: "2.3.10"
 
 package:
   name: some-sass-language-server
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/some-sass-language-server/-/some-sass-language-server-${{ version }}.tgz
-  sha256: ffc11d5fb2ac466f3ae63e8651af70567879331124916684646f9a37379b2aca
+  sha256: a7388e0056eb703ed9fc7bce6d61592e842dee7cd907ab4eaf3b43e40ff80e1b
 
 build:
   number: 0
